@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Outline Property - All in One Example</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #f0f0f0;
+    padding: 30px;
+  }
+
+  .outline-box {
+    width: 300px;
+    height: 150px;
+    background: white;
+    margin: 30px auto;
+    text-align: center;
+    line-height: 150px;
+    font-weight: bold;
+    color: #333;
+  }
+
+  /* ✅ All outline sub-properties in one example */
+  .outline-example {
+    /* Individual properties */
+    outline-style: solid;         /* solid, dotted, dashed, double, groove, ridge, inset, outset, none */
+    outline-color: red;           /* can use named, hex, rgb, or gradient (with tricks) */
+    outline-width: 5px;           /* thickness of outline */
+    outline-offset: 8px;          /* space between border and outline */
+
+    /* Shorthand (overrides above if used later) */
+    outline: 4px dashed blue;     /* width style color */
+
+    /* Add border for contrast */
+    border: 3px solid black;
+    border-radius: 15px;
+
+    /* Add subtle shadow for clarity */
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+  }
+
+  /* Example with different styles */
+  .outline-dotted { outline: 3px dotted green; outline-offset: 10px; }
+  .outline-double { outline: 6px double orange; outline-offset: 6px; }
+  .outline-groove { outline: 6px groove purple; outline-offset: 4px; }
+
+</style>
+</head>
+<body>
+
+<h2 style="text-align:center;">All Outline Properties in Action</h2>
+
+<div class="outline-box outline-example">
+  Solid Outline
+</div>
+
+<div class="outline-box outline-dotted">
+  Dotted Outline
+</div>
+
+<div class="outline-box outline-double">
+  Double Outline
+</div>
+
+<div class="outline-box outline-groove">
+  Groove Outline
+</div>
+
+</body>
+</html>
