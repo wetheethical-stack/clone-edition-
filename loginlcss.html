@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login page</title>
+   <style>
+header,footer{
+   height: 70px;
+   width: 100%;
+   background-color: rgb(253, 47, 47);
+   color: white;
+   text-align: center;
+   padding: 20px;
+   font-size: large;
+}
+.formContainer{
+   width: 400px;
+  box-shadow: 0px 0px 10px rgb(209, 32, 32);
+  border-radius: 10px;
+   margin: 80px auto;
+   padding: 20px;
+   text-align: center;
+}
+label{
+   font-size: xx-large;
+}
+input{
+   height: 30px;
+   width: 300px;
+   border-top-style: none;
+   border-left-style: none;
+   border-right-style: none;
+   outline: none;
+   font-size: larger;
+   padding: 10px;
+   margin: 5px;
+}
+.one{
+   font-size: x-large;
+   padding: 5px;
+}
+.btn{
+   height: 50px;
+   width: 120px;
+   background-color: blue;
+   color: white;
+   border: none;
+   border-radius: 10px;
+}
+.btn:active{
+   background-color: white;
+   color: black;
+   border: 2px solid black;
+}
+p{
+   font-size: larger;
+}
+
+   </style>
+</head>
+<body>
+<header>
+   <h1>Login Page</h1>
+</header>
+<main>
+<form class="formContainer">
+   <label>Username</label><br>
+   <input type="text" name="username" placeholder="Enter username">
+   <br><br>
+   <label>Password</label><br>
+   <input type="password" name="password" placeholder="Enter password">
+   <br>
+   <a href="recssl.html" class="one">forgot password?</a>
+   <br><br>
+   <button class="btn">Login</button>
+   <p>Don't have account <a href="SCSS.html">Click here</a>
+   for signup</p>
+</form>
+ 
+</main>
+<footer>
+   <h1>&copy; CopyRights 2025</h1>
+</footer>
+</body>
+</html>

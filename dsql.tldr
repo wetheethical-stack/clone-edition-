@@ -36,26 +36,527 @@
 		{
 			"id": "pointer:pointer",
 			"typeName": "pointer",
-			"x": 969.2653334625047,
-			"y": 787.0289493984586,
-			"lastActivityTimestamp": 1760687628073,
+			"x": 3304.2759948085104,
+			"y": -10828.901693697544,
+			"lastActivityTimestamp": 1761562455909,
 			"meta": {}
 		},
 		{
-			"x": 4068.594797406143,
-			"y": 651.320257673057,
-			"z": 0.08932158552473085,
+			"x": 1653.3738302107365,
+			"y": -10712.20487821694,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:4m2JlxnohbwB5bn-DWUZA",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 461.7326354980469,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "SELECT *\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "FROM PRODUCT\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "WHERE PRODUCT_ID IN (\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "    SELECT PRODUCT_ID\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "    FROM ORDERS\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "    WHERE CID IN (\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "        SELECT CID\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "        FROM CUSTOMER\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "        WHERE FIRST_NAME = 'KIRAN'\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "    )\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": ");\r"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:page",
+			"index": "aBO1lHQV",
+			"typeName": "shape"
+		},
+		{
+			"x": 2423.6014912346363,
+			"y": -10833.187383697554,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:sYaMDDKEra-j7JDQGNJXH",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "l",
+				"w": 1817.0923969191977,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": false,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "SELECT * FROM EMP WHERE SAL>ANY (SELECT SAL FROM EMP WHERE DNO = 111);"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:page",
+			"index": "aFP6xUzO",
+			"typeName": "shape"
+		},
+		{
+			"x": -765.408113099333,
+			"y": 11290.277071701496,
+			"z": 0.3038697338210871,
 			"meta": {},
 			"id": "camera:page:page",
 			"typeName": "camera"
 		},
 		{
+			"x": 2147.1439655992,
+			"y": -10665.863536258406,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:0-EsfIJLDX9uyCBqpWCjE",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 496.9554138183594,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "SELECT COUNT(*) AS NO_OF_CUSTOMERS\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "FROM CUSTOMER\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "WHERE LID IN (\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "    SELECT LID\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "    FROM LOCATION\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "    WHERE CITY = 'KERALA'\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": ");\r"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:page",
+			"index": "aCwj70JV",
+			"typeName": "shape"
+		},
+		{
+			"x": 1911.3954972222732,
+			"y": -8946.56517136632,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:Xo3iuIITB06C5BjI9rQ1K",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 1279.3667682383211,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": false,
+				"scale": 1.3544314744622816,
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "USE company_1;"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "SELECT * FROM EMP WHERE DNO!=110 AND DNO!=111 AND DNO!=113;"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "SELECT * FROM EMP WHERE SAL BETWEEN 35000 AND 45000;"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "SELECT * FROM EMP WHERE DOB NOT BETWEEN '1995-01-01' AND '1995-12-31';"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "SELECT * FROM EMP WHERE COMM IS NOT NULL;"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "SELECT * FROM EMP WHERE CID IS NULL;"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "SELECT FNAME FROM EMP WHERE FNAME LIKE '%A%';"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "SELECT FNAME FROM EMP WHERE FNAME LIKE '%H%';"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "SELECT MAX(SAL) AS 'MAXIMUM SALARY', MIN(SAL) AS 'MINIMUM SALARY' FROM EMP;"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "SELECT SUM(SAL), MAX(SAL) FROM EMP WHERE JOB='SALESMAN';"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "SELECT FNAME FROM EMP WHERE JOB='SALESMAN' AND SAL=45000;"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "SELECT AVG(SAL) FROM EMP WHERE JOB='DEVELOPER';"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "SELECT * FROM EMP;"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "SELECT COUNT(*) AS 'TOTAL EMPLOYEES' FROM EMP;"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "SELECT COUNT(*) AS 'TOTAL Developer' FROM EMP WHERE JOB='Developer';"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "SELECT COUNT(*) FROM EMP GROUP BY DNO;"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "SELECT COUNT(*), DNO FROM EMP WHERE JOB IN ('SALESMAN', 'MANAGER') GROUP BY DNO;"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							},
+							"content": [
+								{
+									"type": "text",
+									"text": "SELECT COUNT(*), DNO FROM EMP WHERE SAL >= 38800 GROUP BY DNO HAVING MAX(SAL) <= 150000;"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"attrs": {
+								"dir": "auto"
+							}
+						}
+					]
+				}
+			},
+			"parentId": "page:page",
+			"index": "a04Dz7cl",
+			"typeName": "shape"
+		},
+		{
 			"editingShapeId": null,
 			"croppingShapeId": null,
 			"selectedShapeIds": [
-				"shape:CUHaUNidh02MIKvGL8zdV"
+				"shape:sYaMDDKEra-j7JDQGNJXH"
 			],
-			"hoveredShapeId": "shape:CUHaUNidh02MIKvGL8zdV",
+			"hoveredShapeId": null,
 			"erasingShapeIds": [],
 			"hintingShapeIds": [],
 			"focusedGroupId": null,
@@ -65,8 +566,170 @@
 			"typeName": "instance_page_state"
 		},
 		{
-			"x": 47.920555435642655,
-			"y": 108.8089502043845,
+			"x": 1568.3661342747635,
+			"y": -11025.21148362961,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:dwI2WJECxGT50Ve_vXT6g",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 505.3398785606053,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": false,
+				"scale": 0.7602068855507524,
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "SELECT CITY\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "FROM LOCATION\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "WHERE LID IN (\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "    SELECT LID\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "    FROM CUSTOMER\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "    WHERE CID IN (\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "        SELECT CID\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "        FROM ORDERS\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "        WHERE PRODUCT_ID IN (\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "            SELECT PRODUCT_ID\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "            FROM PRODUCT\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "            WHERE PNAME = 'HEADPHONES'\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "        )\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "    )\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": ");\r"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:page",
+			"index": "aA6B7LbV",
+			"typeName": "shape"
+		},
+		{
+			"x": -484.15869885409074,
+			"y": -10221.444731867678,
 			"rotation": 0,
 			"isLocked": false,
 			"opacity": 1,
@@ -76,7 +739,7 @@
 			"props": {
 				"color": "black",
 				"size": "xl",
-				"w": 1265.5839967903116,
+				"w": 2376.217415781892,
 				"font": "draw",
 				"textAlign": "start",
 				"autoSize": false,
@@ -158,8 +821,98 @@
 			"typeName": "shape"
 		},
 		{
-			"x": -38.1240464656147,
-			"y": 823.3116379784498,
+			"x": 2826.8137636115625,
+			"y": -10715.324514096048,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:N0EutufAWwFWNcC6ifQXv",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 344.70294189453125,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": true,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "SELECT *\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "FROM EMP\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "WHERE EID = (\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "    SELECT MGR\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "    FROM EMP\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "    WHERE FNAME = 'Murali'\r"
+								}
+							]
+						},
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": ");\r"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:page",
+			"index": "aEzIdhfl",
+			"typeName": "shape"
+		},
+		{
+			"x": -570.2033007553481,
+			"y": -9506.942044093612,
 			"rotation": 0,
 			"isLocked": false,
 			"opacity": 1,
@@ -194,8 +947,44 @@
 			"typeName": "shape"
 		},
 		{
-			"x": -70.86137280461458,
-			"y": 65.19187793250774,
+			"x": 1958.4913225582168,
+			"y": -11012.209210579065,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:yzsueU9JRrCV2n-19fBkZ",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 784.82666015625,
+				"font": "draw",
+				"textAlign": "middle",
+				"autoSize": true,
+				"scale": 1.518162801316857,
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "SELECT FNAME, LNAME FROM EMP WHERE FNAME='SIDDARTH';\r"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:page",
+			"index": "a8xaAbbV",
+			"typeName": "shape"
+		},
+		{
+			"x": -681.6937431344493,
+			"y": -10280.565564348592,
 			"rotation": 0,
 			"isLocked": false,
 			"opacity": 1,
@@ -203,7 +992,7 @@
 			"id": "shape:PsFPk5uS2T3p6jYPk-Hj1",
 			"type": "geo",
 			"props": {
-				"w": 1862.4857266361507,
+				"w": 2180.9447983285245,
 				"h": 2247.0809089508552,
 				"geo": "rectangle",
 				"dash": "draw",
@@ -231,8 +1020,8 @@
 			"typeName": "shape"
 		},
 		{
-			"x": 100.72853856811003,
-			"y": 499.3384065382859,
+			"x": -493.6045276015577,
+			"y": -9993.946878010265,
 			"rotation": 0,
 			"isLocked": false,
 			"opacity": 1,
@@ -246,7 +1035,7 @@
 				"font": "draw",
 				"textAlign": "start",
 				"autoSize": false,
-				"scale": 1,
+				"scale": 1.8573903419547286,
 				"richText": {
 					"type": "doc",
 					"content": [
@@ -303,6 +1092,152 @@
 			"typeName": "shape"
 		},
 		{
+			"x": 1901.2874782324816,
+			"y": -8971.538563800079,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:HCMFjvKH9-cfvILkc98_R",
+			"type": "geo",
+			"props": {
+				"w": 1755.7211302896876,
+				"h": 841.9170226860624,
+				"geo": "rectangle",
+				"dash": "draw",
+				"growY": 0,
+				"url": "",
+				"scale": 1,
+				"color": "black",
+				"labelColor": "black",
+				"fill": "none",
+				"size": "m",
+				"font": "draw",
+				"align": "middle",
+				"verticalAlign": "middle",
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph"
+						}
+					]
+				}
+			},
+			"parentId": "page:page",
+			"index": "a6VwPxNV",
+			"typeName": "shape"
+		},
+		{
+			"x": -480.85724239594265,
+			"y": -9406.409004430956,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:WQ5s282Ea-6oU05SLfSj0",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 771.485107421875,
+				"font": "draw",
+				"textAlign": "middle",
+				"autoSize": true,
+				"scale": 1.8423437542192282,
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "SELECT * FROM EMP WHERE SAL BETWEEN 35000 AND 45000;"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:page",
+			"index": "a5ty0YdV",
+			"typeName": "shape"
+		},
+		{
+			"x": 1938.0671902202207,
+			"y": -10950.394351186582,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:ukyXQFHDmUfK3SZN4rbCw",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 919.9999389648438,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": false,
+				"scale": 1.5761607930227866,
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "SELECT FNAME, LNAME FROM EMP WHERE DNO IN (SELECT DNO FROM DEPT WHERE LID IN (SELECT LID FROM LOCATION WHERE CITY='HYDERABAD'));"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:page",
+			"index": "a9z6mGil",
+			"typeName": "shape"
+		},
+		{
+			"x": 1450.6615688120914,
+			"y": -11059.347886087262,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:wxLuZarLZneUEnW6IsiGp",
+			"type": "geo",
+			"props": {
+				"w": 2490.432401983402,
+				"h": 764.4225811568103,
+				"geo": "rectangle",
+				"dash": "draw",
+				"growY": 0,
+				"url": "",
+				"scale": 1,
+				"color": "black",
+				"labelColor": "black",
+				"fill": "none",
+				"size": "m",
+				"font": "draw",
+				"align": "middle",
+				"verticalAlign": "middle",
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph"
+						}
+					]
+				}
+			},
+			"parentId": "page:page",
+			"index": "a7xMVDDV",
+			"typeName": "shape"
+		},
+		{
 			"meta": {},
 			"id": "page:page",
 			"name": "Page 1",
@@ -319,11 +1254,14 @@
 		{
 			"followingUserId": null,
 			"opacityForNextShape": 1,
-			"stylesForNextShape": {},
+			"stylesForNextShape": {
+				"tldraw:geo": "rectangle",
+				"tldraw:size": "l"
+			},
 			"brush": null,
 			"scribbles": [],
 			"cursor": {
-				"type": "default",
+				"type": "move",
 				"rotation": 0
 			},
 			"isFocusMode": false,
@@ -333,8 +1271,8 @@
 			"screenBounds": {
 				"x": 0,
 				"y": 0,
-				"w": 880.5279541015625,
-				"h": 328.71282958984375
+				"w": 1133.4652099609375,
+				"h": 463.3663024902344
 			},
 			"insets": [
 				false,
@@ -349,7 +1287,7 @@
 			"isChatting": false,
 			"highlightedUserIds": [],
 			"isFocused": true,
-			"devicePixelRatio": 1.5150001049041748,
+			"devicePixelRatio": 1.2625000476837158,
 			"isCoarsePointer": false,
 			"isHoveringCanvas": true,
 			"openMenus": [],
@@ -360,6 +1298,42 @@
 			"id": "instance:instance",
 			"currentPageId": "page:page",
 			"typeName": "instance"
+		},
+		{
+			"x": 2013.234863765747,
+			"y": -10768.811527163032,
+			"rotation": 0,
+			"isLocked": false,
+			"opacity": 1,
+			"meta": {},
+			"id": "shape:W6xwJkxsBKZ1EWmUj6gSB",
+			"type": "text",
+			"props": {
+				"color": "black",
+				"size": "m",
+				"w": 919.9999389648438,
+				"font": "draw",
+				"textAlign": "start",
+				"autoSize": false,
+				"scale": 1,
+				"richText": {
+					"type": "doc",
+					"content": [
+						{
+							"type": "paragraph",
+							"content": [
+								{
+									"type": "text",
+									"text": "SELECT COUNT(*) FROM CUSTOMER WHERE LID IN (SELECT LID FROM LOCATION WHERE STATE = 'KERALA');"
+								}
+							]
+						}
+					]
+				}
+			},
+			"parentId": "page:page",
+			"index": "aDaKab9V",
+			"typeName": "shape"
 		}
 	]
 }

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reset Password</title>
+    <style>
+        header,footer{
+        height: 70px;
+        width: 100%;
+        background-color: rgb(200, 29, 29);
+        color: white;
+        text-align: center;
+        padding: 20px;
+        font-size: large;
+        }
+        .formContainer{
+        width: 400px;
+        box-shadow: 0px 0px 10px rgb(223, 25, 25);
+        border-radius: 10px;
+        margin: 80px auto;
+        padding: 20px;
+        text-align: center;
+        }
+        label{
+        font-size: x-large;
+        }
+        input{
+        height: 30px;
+        width: 300px;
+        border-top-style:none ;
+        border-left-style: none;
+        border-right-style: none;
+        outline: none;
+        font-size: larger;
+        padding: 10px;
+        margin: 5px;
+        }
+        .btn{
+        height: 50px;
+        width: 120px;
+        background-color: blue;
+        color: white;
+        border: none;
+        border-radius: 10px;
+        }
+        .btn:active{
+        background-color: white;
+        color: black;
+        border: 2px solid black;
+        }
+        p{
+        font-size: larger;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Reset Password</h1>
+    </header>
+    <main>
+        <form class="formContainer">
+            <label>Name</label><br>
+            <input type="text" name="username" placeholder="Enter name">
+            <br></br>
+            <label>Email </label><br>
+            <input type="text" placeholder="Enter email">
+            <br></br>
+            <label>Phone Number</label>
+            <input type="text" placeholder="Enter Phone number">
+            <br></br>
+            <label>New Password</label>
+            <input type="text" placeholder="Enter New Password">
+            <br></br>
+            <label>Confirm Password</label>
+            <input type="text" placeholder="Confirm Password">
+            <br></br>
+            <label>OTP</label><br>
+            <input type="text" placeholder="Enter OTP"><br></br>
+            <button class="btn">Submit</button>
+            <br>
+            <p>Go Back to  <a href="loginlcss.html">Login page</a></p>
+        </form>
+    </main>
+
+    <footer>
+        <h1>&copy;CopyRights</h1>
+    </footer>
+</body>
+</html>
